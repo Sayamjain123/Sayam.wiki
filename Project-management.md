@@ -1,0 +1,7 @@
+* Engineering exploration# 
+* Course project data## 
+* Student information### 
+1. Student name-Sayam jain
+1. Student address-Yalakki Oni Near Pragati xerox,Haveri-581110![](https://images.app.goo.gl/ZrwuhP4GULBptiHn8)
+1. Hobbies/Interests - Reading , writing,playing cricket.
+
