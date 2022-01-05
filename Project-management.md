@@ -4,5 +4,4 @@
 1. Student name-Sayam jain
 1. Student address-Yalakki Oni Near Pragati xerox,Haveri-581110
 1. Hobbies/Interests - Reading , writing,playing cricket.
-![](https://images.app.goo.gl/vbCQCVEJFcwQh8CV8)
-
+![](https://www.softbankrobotics.com/emea/themes/custom/softbank/images/full-nao.png)
